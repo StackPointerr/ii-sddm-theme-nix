@@ -230,8 +230,7 @@ Item {
                     font.weight: Font.DemiBold
                     renderType: Text.QtRendering
                     horizontalAlignment: Text.AlignLeft
-                    text: Qt.formatDate(timeContainer.dateTime, "dddd, d MMMM")
-
+                    text: timeContainer.dateTime.toLocaleDateString(Qt.locale("pl_PL"), "dddd, d MMMM")
                     anchors {
                         horizontalCenter: parent.horizontalCenter
                     }
@@ -468,7 +467,7 @@ Item {
 
                         color: "white"
                         font.family: Appearance.waffleFont
-                        text: "Welcome"
+                        text: "Witaj"
                         renderType: Text.QtRendering
                         font.pixelSize: 26
                         anchors.horizontalCenter: parent.horizontalCenter

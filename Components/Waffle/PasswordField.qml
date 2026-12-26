@@ -44,7 +44,7 @@ TextField {
     Text {
         id: customPlaceholder
 
-        text: "Password"
+        text: "Hasło"
         font: passwordField.font
         color: Appearance.highContrastEnabled ? "#FFFFFF" : Colors.on_surface
         opacity: Appearance.highContrastEnabled ? 1 : 0.8
